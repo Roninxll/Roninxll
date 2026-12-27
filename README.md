@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hello there 👋
 
 <!--
 **Roninxll/Roninxll** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -18,14 +18,12 @@ Here are some ideas to get you started:
 
 
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&weight=500&size=22&pause=1000&color=00FF00&center=true&vCenter=true&random=false&width=524&lines=Bem+vindo+ao+meu+perfil!" alt="Typing SVG">
-  </a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Jersey+20&size=30&pause=1000&color=00FF00&width=435&lines=Bem+vindos+ao+meu+perfil" alt="Typing SVG" /></a>
 </div>
 
 
 <div> 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&weight=500&size=22&pause=1000&color=00FF00&Rigth=true&vCenter=true&random=false&width=524&lines=Estudando!" alt="Typing SVG">
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=geist+pixel&duration=2&pause=1000&color=00FF00&width=435&lines=Estudando+%F0%9F%91%87" alt="Typing SVG" /></a>
 </div>
 
 <div style="display: inline_block"><br>
