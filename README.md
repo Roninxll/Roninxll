@@ -1,19 +1,5 @@
 ## Hello there 👋
 
-<!--
-**Roninxll/Roninxll** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
 <img align="center" alt="" width="100" src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fmedia1.tenor.com%2Fm%2F3jgXtFThHTEAAAAd%2Fxs19-baby-yoda.gif&f=1&nofb=1&ipt=1542fa4b2060fe7699147da1872eb3d6f1e81b4efd1d994d19e691c71e35d63e&ipo=images">
 
 
@@ -34,8 +20,15 @@ Here are some ideas to get you started:
  
 </div>
 
-##
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=geist+pixel&duration=2&pause=1000&color=00FF00&width=435&lines=Redes+sociais" alt="Typing SVG" /></a>
+### MÉTRICAS
+
+<div data-importer="stats" align="center">
+  <img src="https://raw.githubusercontent.com/Roninxll/Roninxll/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
+  <img src="https://raw.githubusercontent.com/Roninxll/Roninxll/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"/>
+</div>
+
+
+### REDES SOCIAIS
 
 <div> 
   <a href="https://www.youtube.com/channel/UC" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" target="_blank"></a>
